@@ -17,8 +17,8 @@ application:
 services:
   merran:
     # ghcr.io/merran-app/merran:next
-    # upstream: ghcr.io/merran-app/merran:next@sha256:f33a528987289def677452f39043af63f8dd016cf67890ece0ba390aa5a316db
-    image: ghcr.io/merran-app/merran:next@sha256:f33a528987289def677452f39043af63f8dd016cf67890ece0ba390aa5a316db
+    # upstream: ghcr.io/merran-app/merran:next@sha256:78e9cdfb33754ae50a4b81776819a9c4e713390d6d0f84d13f50e62404ef7abc
+    image: ghcr.io/merran-app/merran:next@sha256:78e9cdfb33754ae50a4b81776819a9c4e713390d6d0f84d13f50e62404ef7abc
     environment:
       - TZ=Asia/Shanghai
     binds:
